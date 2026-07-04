@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+--font-uni: "UnifrakturMaguntia", cursive;
+--font-play: "Playwrite NZ", cursive;
+}
+@theme {
+  --font-material: "Material Symbols Rounded";
+}
